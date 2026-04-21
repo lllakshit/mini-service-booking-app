@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Mini Service Booking",
+    "slug": "mini-service-booking-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#f8fafc"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.miniservicebooking.app"
+    },
+    "android": {
+      "package": "com.miniservicebooking.app"
+    }
+  }
+}
