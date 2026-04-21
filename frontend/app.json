@@ -15,6 +15,12 @@
     },
     "android": {
       "package": "com.miniservicebooking.app"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "296e323d-378c-4de5-8a2c-35f9149c01b7"
+      }
+    },
+    "owner": "lakshitthegreat"
   }
 }
