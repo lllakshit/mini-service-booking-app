@@ -8,6 +8,9 @@
       "distribution": "internal"
     },
     "preview": {
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://mini-service-booking-app.onrender.com/api"
+      },
       "android": {
         "buildType": "apk"
       }
@@ -15,4 +18,3 @@
     "production": {}
   }
 }
-
