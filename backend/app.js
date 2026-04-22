@@ -11,6 +11,16 @@ app.use(
 );
 app.use(express.json());
 
+app.get("/", (_req, res) => {
+  res.status(200).json({
+    message: "Mini Service Booking API is running",
+    endpoints: {
+      health: "/health",
+      bookings: "/api/bookings"
+    }
+  });
+});
+
 app.get("/health", (_req, res) => {
   res.status(200).json({ status: "ok" });
 });
@@ -29,4 +39,3 @@ app.use((err, _req, res, _next) => {
 });
 
 module.exports = app;
-
